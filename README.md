@@ -9,7 +9,7 @@
 ![Nudge Healthcare](https://img.shields.io/badge/넛지헬스케어(캐시워크)-F0A500?style=flat&logoColor=white) <br>
 <strong>Frontend Engineer | Frontend Part 3 | 2026.12.08 ~ ing</strong><br>
 <ul>
-  <li>캐시워크 트로스트 서비스 개발</li>
+  <li>캐시워크 트로스트 웹뷰/웹 서비스 개발</li>
   <li>넛지 EAP 어드민 페이지 개발</li>
 </ul>
 
